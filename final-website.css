@@ -89,9 +89,6 @@ main {
     font-size: 1.1rem;
 }
 
-/* =================================
-   FLEXBOX CARD LAYOUT
-================================= */
 
 .grid {
     display: flex;
@@ -106,7 +103,7 @@ main {
     border-radius: 10px;
     padding: 25px;
 
-    /* Allows cards to resize automatically */
+    
     flex: 1 1 280px;
 
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
@@ -144,9 +141,6 @@ main {
     font-weight: bold;
 }
 
-/* =================================
-   FOOTER
-================================= */
 
 footer {
     background-color: #302b35;
@@ -156,9 +150,6 @@ footer {
     margin-top: auto;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
 
 @media (max-width: 768px) {
 
