@@ -205,3 +205,16 @@ footer {
         padding: 18px;
     }
 }
+.venue-ranking {
+  padding-left: 1.5rem;
+}
+
+.venue-ranking li::marker {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.venue-ranking h2,
+.venue-ranking .meta {
+    text-align: center;
+}
