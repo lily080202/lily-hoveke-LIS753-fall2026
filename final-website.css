@@ -62,9 +62,6 @@ nav a.active {
     background-color: hsl(273, 59%, 69%);
 }
 
-/* =================================
-   MAIN CONTENT
-================================= */
 
 main {
     width: 90%;
@@ -217,4 +214,23 @@ footer {
 .venue-ranking h2,
 .venue-ranking .meta {
     text-align: center;
+}
+
+.venue-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 15px;
+  max-width: 650px;
+}
+
+.venue-photos img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+table {
+  margin: 0 auto;
 }
